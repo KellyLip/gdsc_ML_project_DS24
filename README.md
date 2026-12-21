@@ -10,8 +10,6 @@
 
 **Target:** `LN_IC50`, the log of the dose that kills half of the cells (low = sensitive, high = resistant).
 
-The whole project is in **one notebook**: [`gdsc_ML_project_DS24.ipynb`](gdsc_ML_project_DS24.ipynb). Every block of code has an explanation before it, every result an explanation after it, and there are 45 graphs and a glossary of the machine learning words at the end.
-
 ## What's in this folder
 
 ```
@@ -53,8 +51,6 @@ The RNA file is too big for GitHub (1.3 GB), so it is not in this repo. Without 
 | 12 | The final model scored **once** on the test set; drug by drug; by pathway; cross-validation; the model's weights; business value | ~4 min |
 | 13 | Extra: the doctor's question, *which drugs for a new tumour?* Scoring with z-scores, a top-10 drug list, an example report | seconds |
 | 14 | Conclusions, limitations, next steps, glossary | seconds |
-
-*On a laptop: about **40 minutes** in total. On Google Colab it can be 2 to 3 times slower.
 
 ## How to run it
 
@@ -111,10 +107,8 @@ Once RNA is in, DNA adds nothing (0.524 without DNA, 0.523 with it), so the fina
 
 ## Limitations
 
-- Cell lines are not patients (no immune system, grown in plastic dishes).
-- 72% of the `LN_IC50` values are estimates beyond the highest dose tested.
 - Small data per drug (about 550 to 790 cell lines) against thousands of genes.
-- GDSC data is licensed for research and teaching, not for a commercial service.
+
 
 ## Data sources
 
