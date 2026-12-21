@@ -1,4 +1,4 @@
-# Predicting cancer drug response (GDSC) · the full project
+# Predicting cancer drug response (GDSC)
 
 **Data science course project, DS24**
 
