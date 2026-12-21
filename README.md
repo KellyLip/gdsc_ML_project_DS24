@@ -50,7 +50,7 @@ The RNA file is too big for GitHub (1.3 GB), so it is not in this repo. Without 
 | 11 | All 11 models from the course compared under the same conditions (GBM, Naive Bayes, AdaBoost, XGB, Logistic regression, Random Forest, Decision Tree, SVM, KNN, Extra Trees, Linear regression) | ~20 min |
 | 12 | The final model scored **once** on the test set; drug by drug; by pathway; cross-validation; the model's weights; business value | ~4 min |
 | 13 | Extra: the doctor's question, *which drugs for a new tumour?* Scoring with z-scores, a top-10 drug list, an example report | seconds |
-| 14 | Conclusions, limitations, next steps, glossary | seconds |
+| 14 | Conclusions, limitations, next steps | seconds |
 
 ## How to run it
 
